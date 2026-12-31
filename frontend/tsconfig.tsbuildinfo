@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/client.ts","./src/components/layout.tsx","./src/pages/billspage.tsx","./src/pages/calculatorpage.tsx","./src/pages/dashboardpage.tsx","./src/pages/forecastpage.tsx","./src/pages/profilepage.tsx","./src/pages/savingsbudgetpage.tsx","./src/types/index.ts"],"version":"5.6.3"}
